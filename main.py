@@ -14,7 +14,7 @@ def _swap_dice(dice_1, dice_2):
 def _whole_division(a, b):
     if b != 0 and a % b == 0:
         return a // b
-    raise ValueError(f"Issue dividing {a}/{b}")
+    return None
 
 
 def main():
@@ -50,8 +50,8 @@ def main():
     values = [v for _,v in sorted_items]
     plt.bar(roll_options, values)
     plt.xlabel("Keys")
-    plt.ylabel("Values")
-    plt.title("Bar Chart of Dictionary")
+    plt.ylabel("Num Possibilities")
+    plt.title("Countdown Key Possibilities")
     plt.show()
         
 
